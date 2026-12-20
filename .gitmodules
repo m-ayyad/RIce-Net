@@ -1,0 +1,4 @@
+[submodule "RIce-Net-V2"]
+	path = RIce-Net-V2
+	url = https://github.com/m-ayyad/RIce-Net-V2.git
+	branch = main
